@@ -1,3 +1,8 @@
+# El subdominio de Netlify no debe competir con el dominio propio: sirve el
+# mismo contenido, así que todo se consolida con un 301 al dominio real.
+# El `!` fuerza la regla aunque exista un archivo estático en esa ruta.
+https://giannipasquinelli-webdev.netlify.app/*  https://giannipasquinelli.com.ar/:splat  301!
+
 # Rutas que no existen no deben devolver el HTML de la SPA: eso hace que
 # cualquier archivo faltante (manifiestos, .json, imágenes) responda 200 con
 # HTML y confunda a los validadores.
